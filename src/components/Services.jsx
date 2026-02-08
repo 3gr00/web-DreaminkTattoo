@@ -18,7 +18,7 @@ function Services() {
         <section className="py-12 sm:py-16 md:py-20 bg-white w-full">
             <div className="w-full px-4 sm:px-6 lg:px-8">
                 <div className="max-w-6xl mx-auto">
-                    <h2 className="font-rocker text-2xl sm:text-3xl md:text-5xl font-bold text-center mb-8 sm:mb-12 text-gray-800">Servicios</h2>
+                    <h2 className="font-lora text-2xl sm:text-3xl md:text-5xl font-bold text-center mb-8 sm:mb-12 text-gray-800">Servicios</h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                         {services.map((service, index) => (
                             <div key={index} className="bg-gray-50 p-4 sm:p-6 rounded-lg text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105">

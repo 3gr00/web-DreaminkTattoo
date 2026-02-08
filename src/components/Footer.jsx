@@ -5,7 +5,7 @@ function Footer() {
                 <div className="max-w-6xl mx-auto">
                     <div className="flex flex-col sm:flex-row justify-center items-center gap-8 sm:gap-12 mb-8 sm:mb-12">
                         <div className="footer-section flex-1 text-center">
-                            <h3 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4 text-red-500">Dreamink Tattoo</h3>
+                            <h3 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4 text-red-500">DreaminkTattoo</h3>
                             <p className="text-gray-300 text-sm sm:text-base leading-relaxed">Arte corporal profesional con diseños únicos y personalizados.</p>
                         </div>
                         <div className="footer-section flex-1 text-center">
@@ -22,7 +22,7 @@ function Footer() {
                         </div>
                     </div>
                     <div className="text-center pt-4 sm:pt-8 border-t border-gray-800">
-                        <p className="text-gray-400 text-xs sm:text-sm">&copy; 2026 Dreamink Tattoo. Todos los derechos reservados.</p>
+                        <p className="text-gray-400 text-xs sm:text-sm">&copy; 2026 DreaminkTattoo. Todos los derechos reservados.</p>
                     </div>
                 </div>
             </div>

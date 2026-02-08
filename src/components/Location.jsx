@@ -1,24 +1,22 @@
-
 import imgStudio from '../assets/img-studio.png';
 
 function Location() {
     return (
-        <section id="ubicacion" className="py-12 sm:py-16 bg-gray-100 w-full">
+        <section id="ubicacion" className="w-full py-12 bg-gray-100 sm:py-16">
             <div className="w-full px-4 sm:px-6 lg:px-8">
-                <div className="max-w-6xl mx-auto">
-                    <div className="text-center mb-8 sm:mb-12">
-                        <h2 className="font-rocker w-fit mx-auto bg-black text-white p-4 rounded-lg text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">
+                <div className="mx-auto max-w-6xl">
+                    <div className="mb-8 text-center sm:mb-12">
+                        <h2 className="mx-auto font-lora w-fit rounded-lg bg-black p-4 text-2xl font-bold text-white sm:text-3xl md:text-4xl">
                             Ubicación
                         </h2>
                     </div>
 
-                    <div className="bg-gray-100 rounded-lg shadow-lg overflow-hidden">
-                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-2">
-                            <div className="flex flex-col min-h-[250px] w-full rounded-xl overflow-hidden">
-                                {/* Bloque SUPERIOR: Dirección */}
-                                <div className="flex-1 p-6 sm:p-8 flex flex-col justify-center bg-white border-b ">
+                    <div className="overflow-hidden rounded-lg bg-gray-100 shadow-lg">
+                        <div className="grid grid-cols-1 gap-2 lg:grid-cols-2">
+                            <div className="flex min-h-[250px] w-full flex-col overflow-hidden rounded-xl">
+                                <div className="flex flex-1 flex-col justify-center border-b bg-white p-6 sm:p-8">
                                     <div className="space-y-2">
-                                        <h3 className="text-lg font-semibold text-gray-800 mb-2">
+                                        <h3 className="text-lg font-semibold text-gray-800">
                                             Dirección
                                         </h3>
                                         <p className="text-gray-600">
@@ -27,27 +25,23 @@ function Location() {
                                     </div>
                                 </div>
 
-                                {/* Bloque INFERIOR: Transporte */}
-                                <div className="flex-1 p-2 sm:p-4 flex flex-col justify-center">
-                                    <div 
-                                    className="h-48 sm:h-64 bg-cover rounded-xl shadow-lg bg-position-[center_top_20%]"
-                                        style={{ 
-                                            backgroundImage: `url(${imgStudio})`,
-                                            backgroundSize: '100%'
-                                        }}
+                                <div className="flex flex-1 flex-col justify-center p-2 sm:p-4">
+                                    <div
+                                        className="h-48 rounded-xl bg-cover bg-[center_top_20%] shadow-lg sm:h-64"
+                                        style={{ backgroundImage: `url(${imgStudio})` }}
                                     >
                                     </div>
                                 </div>
                             </div>
 
-                            <div className="relative h-64 sm:h-96 lg:h-full min-h-[400px] ">
+                            <div className="relative min-h-[400px] w-full">
                                 <iframe
-                                    className="w-full h-full"
-                                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d801.8142219245874!2d-4.975550245687804!3d36.49966059700958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1770431853348!5m2!1ses!2ses"
-                                    allowfullscreen=""
+                                    src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d892.2918060893724!2d-4.976166982799343!3d36.499398396915545!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2ses!4v1770519359933!5m2!1ses!2ses"
+                                    className="absolute inset-0 h-full w-full border-0 rounded-xl shadow-sm"
+                                    allowFullScreen=""
                                     loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                ></iframe>
+                                    referrerPolicy="no-referrer-when-downgrade">
+                                </iframe>
                             </div>
                         </div>
                     </div>
