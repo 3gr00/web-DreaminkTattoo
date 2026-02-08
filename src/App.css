@@ -1,0 +1,15 @@
+/* Importación directa al CSS */
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+
+@layer base {
+    .font-rocker {
+        font-family: 'New Rocker', cursive !important;
+        
+    }
+    
+    .font-cinzel {
+        font-family: 'Cinzel', serif !important;
+    }
+}
+
+@import "tailwindcss";
