@@ -29,10 +29,10 @@ function About() {
               </p>
             </div>
 
-            {/* COLLAGE CON TAMAÑOS VARIADOS (5 FOTOS) */}
+            
             <div className="about-collage order-1 lg:order-2 lg:col-span-7 grid grid-cols-4 grid-rows-3 gap-3 h-[500px]">
               
-              {/* 1. Foto Principal: Alta y Estrecha (Vertical) */}
+              
               <div className="col-span-2 row-span-3 overflow-hidden rounded-xl shadow-lg group">
                 <img 
                   src={tattoo1} 
@@ -41,7 +41,7 @@ function About() {
                 />
               </div>
 
-              {/* 2. Foto Superior Derecha: Ancha (Horizontal) */}
+              
               <div className="col-span-2 row-span-1 overflow-hidden rounded-xl shadow-md group">
                 <img 
                   src={tattoo2} 
@@ -50,7 +50,7 @@ function About() {
                 />
               </div>
 
-              {/* 3. Foto Central Pequeña */}
+              
               <div className="col-span-1 row-span-1 overflow-hidden rounded-xl shadow-md group">
                 <img 
                   src={tattoo3} 
@@ -59,7 +59,6 @@ function About() {
                 />
               </div>
 
-              {/* 4. Foto Central Pequeña (Compañera de la 3) */}
               <div className="col-span-1 row-span-1 overflow-hidden rounded-xl shadow-md group">
                 <img 
                   src={tattoo4} 
@@ -68,7 +67,6 @@ function About() {
                 />
               </div>
 
-              {/* 5. Foto Inferior Derecha: Larga y delgada */}
               <div id='servicios' className="col-span-2 row-span-1 overflow-hidden rounded-xl shadow-md group">
                 <img 
                   src={tattoo5} 
